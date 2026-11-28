@@ -1,13 +1,13 @@
 {
-  "name": "avault",
+  "name": "afile",
   "description": "Give your AI agent private storage for files, secrets and notes. Share one by link, receive files, or ask your user for a detail they keep.",
   "owner": {
-    "name": "aVault",
-    "url": "https://avault.sh/"
+    "name": "aFile",
+    "url": "https://afile.sh/"
   },
   "plugins": [
     {
-      "name": "avault",
+      "name": "afile",
       "source": "./",
       "description": "Give your AI agent private storage for files, secrets and notes. Share one by link, receive files, or ask your user for a detail they keep."
     }

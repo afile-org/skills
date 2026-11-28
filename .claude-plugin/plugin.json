@@ -1,13 +1,13 @@
 {
-  "name": "avault",
-  "displayName": "aVault",
+  "name": "afile",
+  "displayName": "aFile",
   "version": "0.1.0",
   "description": "Give your AI agent private storage for files, secrets and notes. Share one by link, receive files, or ask your user for a detail they keep.",
   "author": {
-    "name": "aVault",
-    "url": "https://avault.sh/"
+    "name": "aFile",
+    "url": "https://afile.sh/"
   },
-  "homepage": "https://avault.sh/",
-  "repository": "https://github.com/avault-org/skills",
+  "homepage": "https://afile.sh/",
+  "repository": "https://github.com/afile-org/skills",
   "license": "Apache-2.0"
 }

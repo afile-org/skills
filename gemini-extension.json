@@ -1,0 +1,10 @@
+{
+  "name": "avault",
+  "version": "0.1.0",
+  "description": "Give your AI agent private storage for files, secrets and notes. Share one by link, receive files, or ask your user for a detail they keep.",
+  "mcpServers": {
+    "avault": {
+      "command": "avault-mcp"
+    }
+  }
+}

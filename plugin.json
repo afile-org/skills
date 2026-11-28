@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "avault",
+  "version": "0.1.0",
+  "description": "Give your AI agent private storage for files, secrets and notes. Share one by link, receive files, or ask your user for a detail they keep.",
+  "author": {
+    "name": "aVault",
+    "email": "contact@avault.sh",
+    "url": "https://avault.sh/"
+  },
+  "homepage": "https://avault.sh/",
+  "repository": "https://github.com/avault-org/skills",
+  "license": "Apache-2.0",
+  "keywords": ["agent-storage", "encryption", "secrets", "file-sharing", "private-details"]
+}

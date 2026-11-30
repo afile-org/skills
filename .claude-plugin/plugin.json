@@ -9,5 +9,10 @@
   },
   "homepage": "https://afile.sh/",
   "repository": "https://github.com/afile-org/skills",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "afile": {
+      "command": "afile-mcp"
+    }
+  }
 }

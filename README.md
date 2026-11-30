@@ -8,7 +8,7 @@ Give your assistant its own private storage. It can keep reports, files you send
 npx @afile/cli add
 ```
 
-In Claude Code, add `afile-org/skills` as a plugin marketplace and install `afile@afile`. For Gemini CLI, run `gemini extensions install https://github.com/afile-org/skills`. The plugin's MCP server is `afile-mcp`, which comes with the CLI.
+In Claude Code, add `afile-org/skills` as a plugin marketplace and install `afile@afile`. For Gemini CLI, run `gemini extensions install https://github.com/afile-org/skills`. The plugin also adds the MCP server, `afile-mcp`, which comes with the CLI, so install that first with `npm i -g @afile/cli`.
 
 ## Connect
 

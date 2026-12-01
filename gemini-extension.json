@@ -1,6 +1,6 @@
 {
   "name": "afile",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aFile server.",
   "mcpServers": {
     "afile": {

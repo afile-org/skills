@@ -1,6 +1,6 @@
 # aFile for AI agents
 
-Agents keep their files private. Give your agent somewhere private to keep reports, files you send it and notes, encrypted on your machine before they leave. It can share one file by a link that expires and collect files through a link.
+Agents store files and share them. Give your agent somewhere private to keep reports, files you send it and notes, encrypted on your machine before they leave. It can share one file by a link that expires and collect files through a link.
 
 For API keys, passwords and your own private details, use aFile's sibling, [aSecret](https://asecret.sh) (`npx skills add asecret-org/skills`).
 

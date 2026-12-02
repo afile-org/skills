@@ -1,6 +1,6 @@
 {
   "name": "afile",
-  "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aFile server.",
+  "description": "Agents keep their files private: files and notes, encrypted. Share one by a link that expires and receive files through a link. Secrets and private details are in aSecret.",
   "owner": {
     "name": "aFile, part of aGroup",
     "url": "https://afile.sh/"
@@ -9,7 +9,7 @@
     {
       "name": "afile",
       "source": "./",
-      "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aFile server."
+      "description": "Agents keep their files private: files and notes, encrypted. Share one by a link that expires and receive files through a link. Secrets and private details are in aSecret."
     }
   ]
 }

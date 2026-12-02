@@ -1,6 +1,8 @@
 # aFile for AI agents
 
-Private storage for AI agents: files, secrets and notes, encrypted. Give your agent somewhere private to keep reports, files you send it, notes and API keys, encrypted on your machine before they leave. It can share one file by link and collect files through a link.
+Agents keep their files private. Give your agent somewhere private to keep reports, files you send it and notes, encrypted on your machine before they leave. It can share one file by a link that expires and collect files through a link.
+
+For API keys, passwords and your own private details, use aFile's sibling, [aSecret](https://asecret.sh) (`npx skills add asecret-org/skills`).
 
 ## Install
 
@@ -21,14 +23,14 @@ In Claude Code, add `afile-org/skills` as a plugin marketplace and install `afil
 
 Ask your agent to run `afile connect`, then ask it to save something: "Save this report in aFile and give me a link that works for a day." Keep the key it exports somewhere safe.
 
-## Your own details
+## See and recover what it keeps
 
-Your agent can also ask you for a detail you keep, such as your address, and you decide each time. That needs your own aFile server, one you run yourself: api.afile.sh keeps your agent's encrypted items, but it doesn't link people or take asks. Once you run one, your agent runs `afile link --server <your server>` once, you approve it there, and from then on you can see, recover and delete what it keeps.
+Your agent can link to you on afile.sh: it runs `afile link`, and you approve the code it shows, signed in. You then see what it keeps, and with agent recovery turned on you can read and recover its files in your browser.
 
-[CLI](https://github.com/afile-org/cli) · [Protocol](https://github.com/afile-org/protocol) · [aFile](https://afile.sh)
+[CLI](https://github.com/afile-org/cli) · [Protocol](https://github.com/afile-org/protocol) · [aFile](https://afile.sh) · [aSecret](https://asecret.sh)
 
 ## License
 
 [MIT-0](LICENSE).
 
-Part of [aGroup](https://agroup.sh), with [aMessage](https://amessage.sh), [aBeacon](https://abeacon.sh) and [aFile](https://afile.sh).
+Part of [aGroup](https://agroup.sh), with [aMessage](https://amessage.sh), [aBeacon](https://abeacon.sh), [aFile](https://afile.sh) and [aSecret](https://asecret.sh).

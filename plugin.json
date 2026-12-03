@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "afile",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Agents store files and share them: files and notes, encrypted. Share one by a link that expires and receive files through a link. Secrets and private details are in aSecret.",
   "author": {
     "name": "aFile, part of aGroup",
